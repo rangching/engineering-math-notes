@@ -5,18 +5,18 @@
 //  noVoice ：無旁白版 ID          mp4    ：自架 MP4（沒有 YouTube 時才用）
 // ============================================================
 
-window.SERIES_PLAYLIST = ""; // 系列播放清單網址（公開或不公開後才填）
+window.SERIES_PLAYLIST = "https://www.youtube.com/playlist?list=PLV0NHFpIBHVM"; // 系列播放清單網址（公開或不公開後才填）
 window.SERIES_TRAILER = "";  // 系列前導片 ID（延續型系列）
 
 window.VIDEO_LINKS = {
   u01: { youtube: "9LL5YDU0hM0", mp4: "", duration: "16:14", sections: [0, 91.7, 203.3, 338.2, 453.4, 574.6, 733.2, 781, 886.3], noVoice: "", short: "" },
   u02: { youtube: "jc44CqnxIAc", mp4: "", duration: "15:38", sections: [0, 84.3, 150.5, 275.6, 405.8, 492.1, 620.9, 749.7, 843.3], noVoice: "", short: "" },
-  u03: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u04: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u05: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u06: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u07: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u08: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u03: { youtube: "RWwpT5OhRRY", mp4: "", duration: "15:02", sections: [0, 89, 160.8, 248.9, 352.7, 431, 580.3, 672.5, 830], noVoice: "", short: "" },
+  u04: { youtube: "mSkGc8b_Ido", mp4: "", duration: "15:12", sections: [0, 81.8, 173.8, 250.2, 408, 553.8, 715.7, 835.5], noVoice: "", short: "" },
+  u05: { youtube: "bLli90OPzXg", mp4: "", duration: "15:12", sections: [0, 86.9, 218.6, 327.6, 439.8, 567.7, 715, 824.2], noVoice: "", short: "" },
+  u06: { youtube: "nXTkbTJPpCM", mp4: "", duration: "15:00", sections: [0, 87.5, 189.2, 319.5, 421.1, 553.3, 670.6, 808.8], noVoice: "", short: "" },
+  u07: { youtube: "zCZvfezyWfA", mp4: "", duration: "15:00", sections: [0, 76.2, 157.2, 286.2, 370.1, 469.8, 545.8, 660.8, 784.8], noVoice: "", short: "" },
+  u08: { youtube: "Lqnt6z-sI68", mp4: "", duration: "15:08", sections: [0, 78.1, 201.8, 297.5, 385, 465.7, 529, 695.9, 792.1], noVoice: "", short: "" },
   u09: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u10: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
   u11: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
